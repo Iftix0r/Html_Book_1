@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML To'liq Qo'llanma — Iftixor To'ychiyev</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="print.css" media="print" />
+</head>
+<body>
+
+<!-- MUQOVA -->
+<div class="cover page-break">
+  <div class="cover-badge">To'liq Qo'llanma</div>
+  <div class="cover-title">a
+    <span class="cover-tag">&lt;</span>HTML<span class="cover-tag">/&gt;</span>
+  </div>
+  <p class="cover-sub">Noldan professionallikkacha</p>
+  <div class="cover-divider"></div>
+  <p class="cover-author">Iftixor To'ychiyev</p>
+  <p class="cover-year">2026</p>
+</div>
+
+<!-- MUNDARIJA -->
+<div class="toc page-break">
+  <div class="toc-header">
+    <span class="toc-icon">📋</span>
+    <h2>Mundarija</h2>
+  </div>
+  <div class="toc-grid">
+    <div class="toc-section">
+      <div class="toc-section-title">Asoslar</div>
+      <ol class="toc-list">
+        <li><a href="#bob1"><span>1</span>HTML nima?</a></li>
+        <li><a href="#bob2"><span>2</span>HTML tuzilishi</a></li>
+        <li><a href="#bob3"><span>3</span>Teglar va atributlar</a></li>
+        <li><a href="#bob4"><span>4</span>Matn formatlash</a></li>
+        <li><a href="#bob5"><span>5</span>Ro'yxatlar</a></li>
+      </ol>
+    </div>
+    <div class="toc-section">
+      <div class="toc-section-title">O'rta daraja</div>
+      <ol class="toc-list" start="6">
+        <li><a href="#bob6"><span>6</span>Havolalar</a></li>
+        <li><a href="#bob7"><span>7</span>Rasmlar va media</a></li>
+        <li><a href="#bob8"><span>8</span>Jadvallar</a></li>
+        <li><a href="#bob9"><span>9</span>Formalar</a></li>
+        <li><a href="#bob10"><span>10</span>Blok va inline</a></li>
+      </ol>
+    </div>
+    <div class="toc-section">
+      <div class="toc-section-title">Ilg'or</div>
+      <ol class="toc-list" start="11">
+        <li><a href="#bob11"><span>11</span>Semantik HTML</a></li>
+        <li><a href="#bob12"><span>12</span>Meta teglar va SEO</a></li>
+        <li><a href="#bob13"><span>13</span>Audio va Video</a></li>
+        <li><a href="#bob14"><span>14</span>HTML5 yangiliklari</a></li>
+        <li><a href="#bob15"><span>15</span>Amaliy loyiha</a></li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<!-- BOB 1 -->
+<div class="chapter page-break" id="bob1">
+  <div class="chap-meta">
+    <span class="chap-num">01</span>
+    <span class="chap-label">Kirish</span>
+  </div>
+  <h2>HTML nima?</h2>
+  <p><strong>HTML</strong> (HyperText Markup Language) — veb-sahifalar yaratish uchun ishlatiladigan belgilash tilidir. Brauzer HTML kodini o'qib, uni ko'rinadigan sahifaga aylantiradi.</p>
+  <p>HTML 1991-yilda <strong>Tim Berners-Lee</strong> tomonidan yaratilgan. Hozirda <strong>HTML5</strong> standarti ishlatiladi.</p>
+
+  <div class="info-box">💡 HTML dasturlash tili emas — u belgilash tilidir. Mantiq yo'q, faqat tuzilish bor.</div>
+
+  <h3>Veb texnologiyalar uchburchagi</h3>
+  <div class="three-col">
+    <div class="card card-blue">
+      <div class="card-icon">🏗️</div>
+      <h4>HTML</h4>
+      <p>Tuzilish va kontent</p>
+      <div class="card-tag">Skeleton</div>
+    </div>
+    <div class="card card-pink">
+      <div class="card-icon">🎨</div>
+      <h4>CSS</h4>
+      <p>Ko'rinish va dizayn</p>
+      <div class="card-tag">Skin</div>
+    </div>
+    <div class="card card-yellow">
+      <div class="card-icon">⚡</div>
+      <h4>JavaScript</h4>
+      <p>Interaktivlik</p>
+      <div class="card-tag">Brain</div>
+    </div>
+  </div>
+
+  <h3>HTML tarixi</h3>
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-year">1991</span><span class="tl-text">HTML 1.0 — Tim Berners-Lee</span></div>
+    <div class="tl-item"><span class="tl-year">1995</span><span class="tl-text">HTML 2.0 — Rasmiy standart</span></div>
+    <div class="tl-item"><span class="tl-year">1997</span><span class="tl-text">HTML 3.2 va 4.0</span></div>
+    <div class="tl-item"><span class="tl-year">2008</span><span class="tl-text">HTML5 ishlab chiqila boshlandi</span></div>
+    <div class="tl-item tl-current"><span class="tl-year">2014+</span><span class="tl-text">HTML5 — hozirgi standart ✅</span></div>
+  </div>
+</div>
+
+<!-- BOB 2 -->
+<div class="chapter page-break" id="bob2">
+  <div class="chap-meta">
+    <span class="chap-num">02</span>
+    <span class="chap-label">Asoslar</span>
+  </div>
+  <h2>HTML tuzilishi</h2>
+  <p>Har bir HTML fayl bir xil asosiy tuzilishga ega. Bu "skelet" deb ataladi.</p>
+
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> index.html</div>
+    <pre><code><span class="c-gray">&lt;!-- 1. DOCTYPE: HTML5 ekanligini bildiradi --&gt;</span>
+<span class="c-blue">&lt;!DOCTYPE html&gt;</span>
+
+<span class="c-gray">&lt;!-- 2. html: Sahifaning bosh elementi --&gt;</span>
+<span class="c-purple">&lt;html</span> <span class="c-green">lang</span>=<span class="c-orange">"uz"</span><span class="c-purple">&gt;</span>
+
+  <span class="c-gray">&lt;!-- 3. head: Ko'rinmaydigan meta ma'lumotlar --&gt;</span>
+  <span class="c-purple">&lt;head&gt;</span>
+    <span class="c-purple">&lt;meta</span> <span class="c-green">charset</span>=<span class="c-orange">"UTF-8"</span> <span class="c-purple">/&gt;</span>
+    <span class="c-purple">&lt;meta</span> <span class="c-green">name</span>=<span class="c-orange">"viewport"</span> <span class="c-green">content</span>=<span class="c-orange">"width=device-width"</span><span class="c-purple">/&gt;</span>
+    <span class="c-purple">&lt;title&gt;</span><span class="c-white">Sahifa nomi</span><span class="c-purple">&lt;/title&gt;</span>
+  <span class="c-purple">&lt;/head&gt;</span>
+
+  <span class="c-gray">&lt;!-- 4. body: Ko'rinadigan kontent --&gt;</span>
+  <span class="c-purple">&lt;body&gt;</span>
+    <span class="c-purple">&lt;h1&gt;</span><span class="c-white">Salom, Dunyo!</span><span class="c-purple">&lt;/h1&gt;</span>
+    <span class="c-purple">&lt;p&gt;</span><span class="c-white">Bu mening birinchi sahifam.</span><span class="c-purple">&lt;/p&gt;</span>
+  <span class="c-purple">&lt;/body&gt;</span>
+
+<span class="c-purple">&lt;/html&gt;</span></code></pre>
+  </div>
+
+  <table class="explain-table">
+    <thead><tr><th>Teg</th><th>Vazifasi</th><th>Majburiy?</th></tr></thead>
+    <tbody>
+      <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>HTML5 ekanligini bildiradi</td><td class="yes">✅ Ha</td></tr>
+      <tr><td><code>&lt;html&gt;</code></td><td>Sahifaning bosh elementi</td><td class="yes">✅ Ha</td></tr>
+      <tr><td><code>&lt;head&gt;</code></td><td>Meta ma'lumotlar (ko'rinmaydi)</td><td class="yes">✅ Ha</td></tr>
+      <tr><td><code>&lt;meta charset&gt;</code></td><td>O'zbek harflarini to'g'ri ko'rsatadi</td><td class="yes">✅ Ha</td></tr>
+      <tr><td><code>&lt;title&gt;</code></td><td>Brauzer tabida ko'rinadigan nom</td><td class="yes">✅ Ha</td></tr>
+      <tr><td><code>&lt;body&gt;</code></td><td>Ko'rinadigan kontent</td><td class="yes">✅ Ha</td></tr>
+    </tbody>
+  </table>
+
+  <div class="warning-box">⚠️ <code>lang="uz"</code> atributini unutmang — bu SEO va screen reader uchun muhim.</div>
+</div>
+
+<!-- BOB 3 -->
+<div class="chapter page-break" id="bob3">
+  <div class="chap-meta">
+    <span class="chap-num">03</span>
+    <span class="chap-label">Asoslar</span>
+  </div>
+  <h2>Teglar va atributlar</h2>
+
+  <h3>Teg anatomiyasi</h3>
+  <div class="anatomy-box">
+    <div class="anatomy-code">&lt;<span class="a-tag">a</span> <span class="a-attr">href</span>=<span class="a-val">"https://google.com"</span> <span class="a-attr">target</span>=<span class="a-val">"_blank"</span>&gt;<span class="a-content">Google</span>&lt;/<span class="a-tag">a</span>&gt;</div>
+    <div class="anatomy-labels">
+      <span class="al al1">Ochilish tegi</span>
+      <span class="al al2">Atribut nomi</span>
+      <span class="al al3">Atribut qiymati</span>
+      <span class="al al4">Kontent</span>
+      <span class="al al5">Yopilish tegi</span>
+    </div>
+  </div>
+
+  <h3>Yopilmaydigan (void) teglar</h3>
+  <p>Ba'zi teglar yopilmaydi — ular o'z-o'zidan yopiladi:</p>
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> Void teglar</div>
+    <pre><code><span class="c-purple">&lt;br /&gt;</span>      <span class="c-gray">&lt;!-- Yangi qator --&gt;</span>
+<span class="c-purple">&lt;hr /&gt;</span>      <span class="c-gray">&lt;!-- Gorizontal chiziq --&gt;</span>
+<span class="c-purple">&lt;img</span> <span class="c-green">src</span>=<span class="c-orange">"..."</span> <span class="c-purple">/&gt;</span>  <span class="c-gray">&lt;!-- Rasm --&gt;</span>
+<span class="c-purple">&lt;input</span> <span class="c-green">type</span>=<span class="c-orange">"text"</span> <span class="c-purple">/&gt;</span>  <span class="c-gray">&lt;!-- Kiritish maydoni --&gt;</span>
+<span class="c-purple">&lt;link</span> <span class="c-green">rel</span>=<span class="c-orange">"stylesheet"</span> <span class="c-purple">/&gt;</span>  <span class="c-gray">&lt;!-- CSS ulash --&gt;</span>
+<span class="c-purple">&lt;meta</span> <span class="c-green">charset</span>=<span class="c-orange">"UTF-8"</span> <span class="c-purple">/&gt;</span>  <span class="c-gray">&lt;!-- Meta --&gt;</span></code></pre>
+  </div>
+
+  <h3>Global atributlar</h3>
+  <p>Barcha teglarda ishlatish mumkin bo'lgan atributlar:</p>
+  <table class="explain-table">
+    <thead><tr><th>Atribut</th><th>Vazifasi</th><th>Misol</th></tr></thead>
+    <tbody>
+      <tr><td><code>id</code></td><td>Noyob identifikator</td><td><code>id="header"</code></td></tr>
+      <tr><td><code>class</code></td><td>CSS klassi</td><td><code>class="btn primary"</code></td></tr>
+      <tr><td><code>style</code></td><td>Inline CSS</td><td><code>style="color:red"</code></td></tr>
+      <tr><td><code>title</code></td><td>Tooltip matni</td><td><code>title="Ko'proq ma'lumot"</code></td></tr>
+      <tr><td><code>hidden</code></td><td>Elementni yashirish</td><td><code>hidden</code></td></tr>
+      <tr><td><code>lang</code></td><td>Til belgisi</td><td><code>lang="uz"</code></td></tr>
+      <tr><td><code>tabindex</code></td><td>Tab tartibini belgilash</td><td><code>tabindex="1"</code></td></tr>
+      <tr><td><code>data-*</code></td><td>Maxsus ma'lumot saqlash</td><td><code>data-id="42"</code></td></tr>
+    </tbody>
+  </table>
+
+  <div class="info-box">💡 <code>id</code> sahifada faqat bir marta ishlatilishi kerak. <code>class</code> esa bir necha elementda takrorlanishi mumkin.</div>
+</div>
+
+<!-- BOB 4 -->
+<div class="chapter page-break" id="bob4">
+  <div class="chap-meta">
+    <span class="chap-num">04</span>
+    <span class="chap-label">Matn</span>
+  </div>
+  <h2>Matn formatlash</h2>
+
+  <h3>Sarlavhalar (h1–h6)</h3>
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> Sarlavhalar</div>
+    <pre><code><span class="c-purple">&lt;h1&gt;</span><span class="c-white">Eng katta — sahifada faqat 1 ta</span><span class="c-purple">&lt;/h1&gt;</span>
+<span class="c-purple">&lt;h2&gt;</span><span class="c-white">Ikkinchi daraja sarlavha</span><span class="c-purple">&lt;/h2&gt;</span>
+<span class="c-purple">&lt;h3&gt;</span><span class="c-white">Uchinchi daraja</span><span class="c-purple">&lt;/h3&gt;</span>
+<span class="c-purple">&lt;h4&gt;</span><span class="c-white">To'rtinchi daraja</span><span class="c-purple">&lt;/h4&gt;</span>
+<span class="c-purple">&lt;h5&gt;</span><span class="c-white">Beshinchi daraja</span><span class="c-purple">&lt;/h5&gt;</span>
+<span class="c-purple">&lt;h6&gt;</span><span class="c-white">Eng kichik sarlavha</span><span class="c-purple">&lt;/h6&gt;</span></code></pre>
+  </div>
+  <div class="preview-box">
+    <div style="font-size:1.8em;font-weight:900;color:#1a202c">h1 — Eng katta</div>
+    <div style="font-size:1.4em;font-weight:700;color:#2d3748">h2 — Ikkinchi daraja</div>
+    <div style="font-size:1.15em;font-weight:600;color:#4a5568">h3 — Uchinchi daraja</div>
+    <div style="font-size:1em;font-weight:600;color:#718096">h4 — To'rtinchi daraja</div>
+    <div style="font-size:0.9em;font-weight:600;color:#a0aec0">h5 — Beshinchi daraja</div>
+    <div style="font-size:0.8em;font-weight:600;color:#cbd5e0">h6 — Eng kichik</div>
+  </div>
+
+  <h3>Matn teglari</h3>
+  <div class="tags-grid">
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;strong&gt;</span><span class="c-white">Muhim</span><span class="c-purple">&lt;/strong&gt;</span></code></pre></div><div class="tag-result"><strong>Muhim</strong> — semantik qalin</div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;em&gt;</span><span class="c-white">Urg'u</span><span class="c-purple">&lt;/em&gt;</span></code></pre></div><div class="tag-result"><em>Urg'u</em> — semantik kursiv</div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;b&gt;</span><span class="c-white">Qalin</span><span class="c-purple">&lt;/b&gt;</span></code></pre></div><div class="tag-result"><b>Qalin</b> — vizual qalin</div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;i&gt;</span><span class="c-white">Kursiv</span><span class="c-purple">&lt;/i&gt;</span></code></pre></div><div class="tag-result"><i>Kursiv</i> — vizual kursiv</div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;u&gt;</span><span class="c-white">Chizilgan</span><span class="c-purple">&lt;/u&gt;</span></code></pre></div><div class="tag-result"><u>Tagiga chizilgan</u></div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;s&gt;</span><span class="c-white">O'chirilgan</span><span class="c-purple">&lt;/s&gt;</span></code></pre></div><div class="tag-result"><s>O'chirilgan matn</s></div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;mark&gt;</span><span class="c-white">Belgilangan</span><span class="c-purple">&lt;/mark&gt;</span></code></pre></div><div class="tag-result"><mark>Belgilangan matn</mark></div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;small&gt;</span><span class="c-white">Kichik</span><span class="c-purple">&lt;/small&gt;</span></code></pre></div><div class="tag-result"><small>Kichik matn</small></div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code>H<span class="c-purple">&lt;sub&gt;</span><span class="c-white">2</span><span class="c-purple">&lt;/sub&gt;</span>O</code></pre></div><div class="tag-result">H<sub>2</sub>O — pastki indeks</div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code>x<span class="c-purple">&lt;sup&gt;</span><span class="c-white">2</span><span class="c-purple">&lt;/sup&gt;</span></code></pre></div><div class="tag-result">x<sup>2</sup> — yuqori indeks</div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;code&gt;</span><span class="c-white">kod</span><span class="c-purple">&lt;/code&gt;</span></code></pre></div><div class="tag-result"><code>console.log()</code></div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-purple">&lt;abbr</span> <span class="c-green">title</span>=<span class="c-orange">"..."</span><span class="c-purple">&gt;</span><span class="c-white">HTML</span><span class="c-purple">&lt;/abbr&gt;</span></code></pre></div><div class="tag-result"><abbr title="HyperText Markup Language">HTML</abbr> — qisqartma</div></div>
+  </div>
+
+  <h3>Iqtibos teglari</h3>
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> Iqtiboslar</div>
+    <pre><code><span class="c-gray">&lt;!-- Katta iqtibos --&gt;</span>
+<span class="c-purple">&lt;blockquote&gt;</span>
+  <span class="c-white">Bilim — eng katta boylik.</span>
+<span class="c-purple">&lt;/blockquote&gt;</span>
+
+<span class="c-gray">&lt;!-- Inline iqtibos --&gt;</span>
+<span class="c-purple">&lt;q&gt;</span><span class="c-white">Qisqa iqtibos</span><span class="c-purple">&lt;/q&gt;</span>
+
+<span class="c-gray">&lt;!-- Manba --&gt;</span>
+<span class="c-purple">&lt;cite&gt;</span><span class="c-white">Alisher Navoiy</span><span class="c-purple">&lt;/cite&gt;</span></code></pre>
+  </div>
+  <div class="preview-box">
+    <blockquote style="border-left:4px solid #f6ad55;padding-left:1rem;color:#4a5568;font-style:italic">Bilim — eng katta boylik.</blockquote>
+  </div>
+</div>
+
+<!-- BOB 5 -->
+<div class="chapter page-break" id="bob5">
+  <div class="chap-meta">
+    <span class="chap-num">05</span>
+    <span class="chap-label">Ro'yxatlar</span>
+  </div>
+  <h2>Ro'yxatlar</h2>
+
+  <div class="two-col">
+    <div>
+      <h3>Tartibsiz — <code>&lt;ul&gt;</code></h3>
+      <div class="code-block">
+        <pre><code><span class="c-purple">&lt;ul&gt;</span>
+  <span class="c-purple">&lt;li&gt;</span><span class="c-white">HTML</span><span class="c-purple">&lt;/li&gt;</span>
+  <span class="c-purple">&lt;li&gt;</span><span class="c-white">CSS</span><span class="c-purple">&lt;/li&gt;</span>
+  <span class="c-purple">&lt;li&gt;</span><span class="c-white">JavaScript</span><span class="c-purple">&lt;/li&gt;</span>
+<span class="c-purple">&lt;/ul&gt;</span></code></pre>
+      </div>
+      <div class="preview-box"><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+    </div>
+    <div>
+      <h3>Tartibli — <code>&lt;ol&gt;</code></h3>
+      <div class="code-block">
+        <pre><code><span class="c-purple">&lt;ol&gt;</span>
+  <span class="c-purple">&lt;li&gt;</span><span class="c-white">Birinchi qadam</span><span class="c-purple">&lt;/li&gt;</span>
+  <span class="c-purple">&lt;li&gt;</span><span class="c-white">Ikkinchi qadam</span><span class="c-purple">&lt;/li&gt;</span>
+  <span class="c-purple">&lt;li&gt;</span><span class="c-white">Uchinchi qadam</span><span class="c-purple">&lt;/li&gt;</span>
+<span class="c-purple">&lt;/ol&gt;</span></code></pre>
+      </div>
+      <div class="preview-box"><ol><li>Birinchi qadam</li><li>Ikkinchi qadam</li><li>Uchinchi qadam</li></ol></div>
+    </div>
+  </div>
+
+  <h3>Ichma-ich ro'yxat (Nested)</h3>
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> Nested list</div>
+    <pre><code><span class="c-purple">&lt;ul&gt;</span>
+  <span class="c-purple">&lt;li&gt;</span><span class="c-white">Frontend</span>
+    <span class="c-purple">&lt;ul&gt;</span>
+      <span class="c-purple">&lt;li&gt;</span><span class="c-white">HTML</span><span class="c-purple">&lt;/li&gt;</span>
+      <span class="c-purple">&lt;li&gt;</span><span class="c-white">CSS</span><span class="c-purple">&lt;/li&gt;</span>
+    <span class="c-purple">&lt;/ul&gt;</span>
+  <span class="c-purple">&lt;/li&gt;</span>
+  <span class="c-purple">&lt;li&gt;</span><span class="c-white">Backend</span>
+    <span class="c-purple">&lt;ul&gt;</span>
+      <span class="c-purple">&lt;li&gt;</span><span class="c-white">Python</span><span class="c-purple">&lt;/li&gt;</span>
+      <span class="c-purple">&lt;li&gt;</span><span class="c-white">Node.js</span><span class="c-purple">&lt;/li&gt;</span>
+    <span class="c-purple">&lt;/ul&gt;</span>
+  <span class="c-purple">&lt;/li&gt;</span>
+<span class="c-purple">&lt;/ul&gt;</span></code></pre>
+  </div>
+  <div class="preview-box">
+    <ul><li>Frontend<ul><li>HTML</li><li>CSS</li></ul></li><li>Backend<ul><li>Python</li><li>Node.js</li></ul></li></ul>
+  </div>
+
+  <h3>Tavsif ro'yxati — <code>&lt;dl&gt;</code></h3>
+  <div class="code-block">
+    <pre><code><span class="c-purple">&lt;dl&gt;</span>
+  <span class="c-purple">&lt;dt&gt;</span><span class="c-white">HTML</span><span class="c-purple">&lt;/dt&gt;</span>
+  <span class="c-purple">&lt;dd&gt;</span><span class="c-white">HyperText Markup Language</span><span class="c-purple">&lt;/dd&gt;</span>
+  <span class="c-purple">&lt;dt&gt;</span><span class="c-white">CSS</span><span class="c-purple">&lt;/dt&gt;</span>
+  <span class="c-purple">&lt;dd&gt;</span><span class="c-white">Cascading Style Sheets</span><span class="c-purple">&lt;/dd&gt;</span>
+<span class="c-purple">&lt;/dl&gt;</span></code></pre>
+  </div>
+  <div class="preview-box">
+    <dl style="margin:0"><dt style="font-weight:700">HTML</dt><dd style="margin-left:1.5rem;color:#718096">HyperText Markup Language</dd><dt style="font-weight:700;margin-top:0.5rem">CSS</dt><dd style="margin-left:1.5rem;color:#718096">Cascading Style Sheets</dd></dl>
+  </div>
+</div>
+
+<!-- BOB 6 -->
+<div class="chapter page-break" id="bob6">
+  <div class="chap-meta">
+    <span class="chap-num">06</span>
+    <span class="chap-label">Navigatsiya</span>
+  </div>
+  <h2>Havolalar</h2>
+
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> Havola turlari</div>
+    <pre><code><span class="c-gray">&lt;!-- Tashqi havola --&gt;</span>
+<span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"https://google.com"</span> <span class="c-green">target</span>=<span class="c-orange">"_blank"</span> <span class="c-green">rel</span>=<span class="c-orange">"noopener"</span><span class="c-purple">&gt;</span>
+  <span class="c-white">Google</span>
+<span class="c-purple">&lt;/a&gt;</span>
+
+<span class="c-gray">&lt;!-- Ichki sahifa --&gt;</span>
+<span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"about.html"</span><span class="c-purple">&gt;</span><span class="c-white">Biz haqimizda</span><span class="c-purple">&lt;/a&gt;</span>
+
+<span class="c-gray">&lt;!-- Sahifa ichidagi bo'lim --&gt;</span>
+<span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"#bob3"</span><span class="c-purple">&gt;</span><span class="c-white">3-bobga o'tish</span><span class="c-purple">&lt;/a&gt;</span>
+
+<span class="c-gray">&lt;!-- Email --&gt;</span>
+<span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"mailto:info@example.com"</span><span class="c-purple">&gt;</span><span class="c-white">Xat yozing</span><span class="c-purple">&lt;/a&gt;</span>
+
+<span class="c-gray">&lt;!-- Telefon --&gt;</span>
+<span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"tel:+998901234567"</span><span class="c-purple">&gt;</span><span class="c-white">Qo'ng'iroq</span><span class="c-purple">&lt;/a&gt;</span>
+
+<span class="c-gray">&lt;!-- Fayl yuklab olish --&gt;</span>
+<span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"fayl.pdf"</span> <span class="c-green">download</span><span class="c-purple">&gt;</span><span class="c-white">PDF yuklab olish</span><span class="c-purple">&lt;/a&gt;</span></code></pre>
+  </div>
+
+  <table class="explain-table">
+    <thead><tr><th>Atribut</th><th>Qiymat</th><th>Vazifasi</th></tr></thead>
+    <tbody>
+      <tr><td><code>href</code></td><td>URL yoki #id</td><td>Havola manzili</td></tr>
+      <tr><td><code>target</code></td><td><code>_blank</code>, <code>_self</code></td><td>Qayerda ochilishi</td></tr>
+      <tr><td><code>rel</code></td><td><code>noopener noreferrer</code></td><td>Xavfsizlik uchun</td></tr>
+      <tr><td><code>download</code></td><td>—</td><td>Faylni yuklab olish</td></tr>
+      <tr><td><code>title</code></td><td>Matn</td><td>Tooltip ko'rsatish</td></tr>
+    </tbody>
+  </table>
+
+  <div class="warning-box">⚠️ <code>target="_blank"</code> ishlatganda <code>rel="noopener noreferrer"</code> qo'shing — bu xavfsizlik zaifligini oldini oladi.</div>
+</div>
+
+<!-- BOB 7 -->
+<div class="chapter page-break" id="bob7">
+  <div class="chap-meta">
+    <span class="chap-num">07</span>
+    <span class="chap-label">Media</span>
+  </div>
+  <h2>Rasmlar va Media</h2>
+
+  <h3>Rasm — <code>&lt;img&gt;</code></h3>
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> Rasm teglari</div>
+    <pre><code><span class="c-gray">&lt;!-- Oddiy rasm --&gt;</span>
+<span class="c-purple">&lt;img</span>
+  <span class="c-green">src</span>=<span class="c-orange">"rasm.jpg"</span>
+  <span class="c-green">alt</span>=<span class="c-orange">"Rasm tavsifi"</span>
+  <span class="c-green">width</span>=<span class="c-orange">"400"</span>
+  <span class="c-green">height</span>=<span class="c-orange">"300"</span>
+  <span class="c-green">loading</span>=<span class="c-orange">"lazy"</span>
+<span class="c-purple">/&gt;</span>
+
+<span class="c-gray">&lt;!-- Rasm + izoh --&gt;</span>
+<span class="c-purple">&lt;figure&gt;</span>
+  <span class="c-purple">&lt;img</span> <span class="c-green">src</span>=<span class="c-orange">"rasm.jpg"</span> <span class="c-green">alt</span>=<span class="c-orange">"Tog' manzarasi"</span> <span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;figcaption&gt;</span><span class="c-white">Chimyon tog'lari, O'zbekiston</span><span class="c-purple">&lt;/figcaption&gt;</span>
+<span class="c-purple">&lt;/figure&gt;</span>
+
+<span class="c-gray">&lt;!-- Responsive rasm --&gt;</span>
+<span class="c-purple">&lt;img</span>
+  <span class="c-green">src</span>=<span class="c-orange">"rasm.jpg"</span>
+  <span class="c-green">alt</span>=<span class="c-orange">"..."</span>
+  <span class="c-green">style</span>=<span class="c-orange">"max-width:100%;height:auto"</span>
+<span class="c-purple">/&gt;</span></code></pre>
+  </div>
+
+  <table class="explain-table">
+    <thead><tr><th>Atribut</th><th>Vazifasi</th></tr></thead>
+    <tbody>
+      <tr><td><code>src</code></td><td>Rasm manzili (majburiy)</td></tr>
+      <tr><td><code>alt</code></td><td>Muqobil matn — SEO + accessibility (majburiy)</td></tr>
+      <tr><td><code>width/height</code></td><td>O'lcham — CLS oldini oladi</td></tr>
+      <tr><td><code>loading="lazy"</code></td><td>Kerak bo'lganda yuklaydi — tezlik oshadi</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Audio — <code>&lt;audio&gt;</code></h3>
+  <div class="code-block">
+    <pre><code><span class="c-purple">&lt;audio</span> <span class="c-green">controls</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;source</span> <span class="c-green">src</span>=<span class="c-orange">"musiqa.mp3"</span> <span class="c-green">type</span>=<span class="c-orange">"audio/mpeg"</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;source</span> <span class="c-green">src</span>=<span class="c-orange">"musiqa.ogg"</span> <span class="c-green">type</span>=<span class="c-orange">"audio/ogg"</span><span class="c-purple">&gt;</span>
+  <span class="c-white">Brauzeringiz audio qo'llab-quvvatlamaydi.</span>
+<span class="c-purple">&lt;/audio&gt;</span></code></pre>
+  </div>
+
+  <h3>Video — <code>&lt;video&gt;</code></h3>
+  <div class="code-block">
+    <pre><code><span class="c-purple">&lt;video</span> <span class="c-green">controls</span> <span class="c-green">width</span>=<span class="c-orange">"640"</span> <span class="c-green">poster</span>=<span class="c-orange">"muqova.jpg"</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;source</span> <span class="c-green">src</span>=<span class="c-orange">"video.mp4"</span> <span class="c-green">type</span>=<span class="c-orange">"video/mp4"</span><span class="c-purple">&gt;</span>
+  <span class="c-white">Brauzeringiz video qo'llab-quvvatlamaydi.</span>
+<span class="c-purple">&lt;/video&gt;</span></code></pre>
+  </div>
+
+  <h3>iframe — Tashqi kontent</h3>
+  <div class="code-block">
+    <pre><code><span class="c-gray">&lt;!-- YouTube video --&gt;</span>
+<span class="c-purple">&lt;iframe</span>
+  <span class="c-green">src</span>=<span class="c-orange">"https://www.youtube.com/embed/VIDEO_ID"</span>
+  <span class="c-green">width</span>=<span class="c-orange">"560"</span>
+  <span class="c-green">height</span>=<span class="c-orange">"315"</span>
+  <span class="c-green">allowfullscreen</span>
+  <span class="c-green">title</span>=<span class="c-orange">"Video nomi"</span>
+<span class="c-purple">&gt;&lt;/iframe&gt;</span></code></pre>
+  </div>
+  <div class="info-box">💡 <code>loading="lazy"</code> atributini rasmlar va iframe larda ishlatish sahifa tezligini sezilarli oshiradi.</div>
+</div>
+
+<!-- BOB 8 -->
+<div class="chapter page-break" id="bob8">
+  <div class="chap-meta">
+    <span class="chap-num">08</span>
+    <span class="chap-label">Ma'lumotlar</span>
+  </div>
+  <h2>Jadvallar</h2>
+
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> To'liq jadval tuzilishi</div>
+    <pre><code><span class="c-purple">&lt;table&gt;</span>
+  <span class="c-gray">&lt;!-- Sarlavha qatori --&gt;</span>
+  <span class="c-purple">&lt;thead&gt;</span>
+    <span class="c-purple">&lt;tr&gt;</span>
+      <span class="c-purple">&lt;th</span> <span class="c-green">scope</span>=<span class="c-orange">"col"</span><span class="c-purple">&gt;</span><span class="c-white">Ism</span><span class="c-purple">&lt;/th&gt;</span>
+      <span class="c-purple">&lt;th</span> <span class="c-green">scope</span>=<span class="c-orange">"col"</span><span class="c-purple">&gt;</span><span class="c-white">Yosh</span><span class="c-purple">&lt;/th&gt;</span>
+      <span class="c-purple">&lt;th</span> <span class="c-green">scope</span>=<span class="c-orange">"col"</span><span class="c-purple">&gt;</span><span class="c-white">Shahar</span><span class="c-purple">&lt;/th&gt;</span>
+    <span class="c-purple">&lt;/tr&gt;</span>
+  <span class="c-purple">&lt;/thead&gt;</span>
+  <span class="c-gray">&lt;!-- Ma'lumot qatorlari --&gt;</span>
+  <span class="c-purple">&lt;tbody&gt;</span>
+    <span class="c-purple">&lt;tr&gt;</span>
+      <span class="c-purple">&lt;td&gt;</span><span class="c-white">Ali</span><span class="c-purple">&lt;/td&gt;</span>
+      <span class="c-purple">&lt;td&gt;</span><span class="c-white">20</span><span class="c-purple">&lt;/td&gt;</span>
+      <span class="c-purple">&lt;td&gt;</span><span class="c-white">Toshkent</span><span class="c-purple">&lt;/td&gt;</span>
+    <span class="c-purple">&lt;/tr&gt;</span>
+  <span class="c-purple">&lt;/tbody&gt;</span>
+  <span class="c-gray">&lt;!-- Pastki qator --&gt;</span>
+  <span class="c-purple">&lt;tfoot&gt;</span>
+    <span class="c-purple">&lt;tr&gt;</span>
+      <span class="c-purple">&lt;td</span> <span class="c-green">colspan</span>=<span class="c-orange">"3"</span><span class="c-purple">&gt;</span><span class="c-white">Jami: 1 ta</span><span class="c-purple">&lt;/td&gt;</span>
+    <span class="c-purple">&lt;/tr&gt;</span>
+  <span class="c-purple">&lt;/tfoot&gt;</span>
+<span class="c-purple">&lt;/table&gt;</span></code></pre>
+  </div>
+
+  <h3>colspan va rowspan</h3>
+  <div class="code-block">
+    <pre><code><span class="c-gray">&lt;!-- Ustunlarni birlashtirish --&gt;</span>
+<span class="c-purple">&lt;td</span> <span class="c-green">colspan</span>=<span class="c-orange">"2"</span><span class="c-purple">&gt;</span><span class="c-white">2 ustun egallaydi</span><span class="c-purple">&lt;/td&gt;</span>
+
+<span class="c-gray">&lt;!-- Qatorlarni birlashtirish --&gt;</span>
+<span class="c-purple">&lt;td</span> <span class="c-green">rowspan</span>=<span class="c-orange">"3"</span><span class="c-purple">&gt;</span><span class="c-white">3 qator egallaydi</span><span class="c-purple">&lt;/td&gt;</span></code></pre>
+  </div>
+
+  <div class="preview-box">
+    <table class="explain-table">
+      <thead><tr><th>Ism</th><th>Yosh</th><th>Shahar</th></tr></thead>
+      <tbody>
+        <tr><td>Ali</td><td>20</td><td>Toshkent</td></tr>
+        <tr><td>Vali</td><td>22</td><td>Samarqand</td></tr>
+        <tr><td colspan="3" style="text-align:center;font-style:italic;color:#718096">Jami: 2 ta o'quvchi</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- BOB 9 -->
+<div class="chapter page-break" id="bob9">
+  <div class="chap-meta">
+    <span class="chap-num">09</span>
+    <span class="chap-label">Formalar</span>
+  </div>
+  <h2>Formalar</h2>
+
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> To'liq forma misoli</div>
+    <pre><code><span class="c-purple">&lt;form</span> <span class="c-green">action</span>=<span class="c-orange">"/yuborish"</span> <span class="c-green">method</span>=<span class="c-orange">"POST"</span><span class="c-purple">&gt;</span>
+
+  <span class="c-gray">&lt;!-- Matn --&gt;</span>
+  <span class="c-purple">&lt;label</span> <span class="c-green">for</span>=<span class="c-orange">"ism"</span><span class="c-purple">&gt;</span><span class="c-white">Ism:</span><span class="c-purple">&lt;/label&gt;</span>
+  <span class="c-purple">&lt;input</span> <span class="c-green">type</span>=<span class="c-orange">"text"</span> <span class="c-green">id</span>=<span class="c-orange">"ism"</span> <span class="c-green">name</span>=<span class="c-orange">"ism"</span>
+    <span class="c-green">placeholder</span>=<span class="c-orange">"Ismingiz"</span> <span class="c-green">required</span> <span class="c-purple">/&gt;</span>
+
+  <span class="c-gray">&lt;!-- Select --&gt;</span>
+  <span class="c-purple">&lt;label</span> <span class="c-green">for</span>=<span class="c-orange">"shahar"</span><span class="c-purple">&gt;</span><span class="c-white">Shahar:</span><span class="c-purple">&lt;/label&gt;</span>
+  <span class="c-purple">&lt;select</span> <span class="c-green">id</span>=<span class="c-orange">"shahar"</span> <span class="c-green">name</span>=<span class="c-orange">"shahar"</span><span class="c-purple">&gt;</span>
+    <span class="c-purple">&lt;option</span> <span class="c-green">value</span>=<span class="c-orange">""</span><span class="c-purple">&gt;</span><span class="c-white">Tanlang...</span><span class="c-purple">&lt;/option&gt;</span>
+    <span class="c-purple">&lt;option</span> <span class="c-green">value</span>=<span class="c-orange">"toshkent"</span><span class="c-purple">&gt;</span><span class="c-white">Toshkent</span><span class="c-purple">&lt;/option&gt;</span>
+    <span class="c-purple">&lt;option</span> <span class="c-green">value</span>=<span class="c-orange">"samarqand"</span><span class="c-purple">&gt;</span><span class="c-white">Samarqand</span><span class="c-purple">&lt;/option&gt;</span>
+  <span class="c-purple">&lt;/select&gt;</span>
+
+  <span class="c-gray">&lt;!-- Radio --&gt;</span>
+  <span class="c-purple">&lt;fieldset&gt;</span>
+    <span class="c-purple">&lt;legend&gt;</span><span class="c-white">Jinsi:</span><span class="c-purple">&lt;/legend&gt;</span>
+    <span class="c-purple">&lt;input</span> <span class="c-green">type</span>=<span class="c-orange">"radio"</span> <span class="c-green">id</span>=<span class="c-orange">"erkak"</span> <span class="c-green">name</span>=<span class="c-orange">"jins"</span> <span class="c-green">value</span>=<span class="c-orange">"erkak"</span><span class="c-purple">&gt;</span>
+    <span class="c-purple">&lt;label</span> <span class="c-green">for</span>=<span class="c-orange">"erkak"</span><span class="c-purple">&gt;</span><span class="c-white">Erkak</span><span class="c-purple">&lt;/label&gt;</span>
+    <span class="c-purple">&lt;input</span> <span class="c-green">type</span>=<span class="c-orange">"radio"</span> <span class="c-green">id</span>=<span class="c-orange">"ayol"</span> <span class="c-green">name</span>=<span class="c-orange">"jins"</span> <span class="c-green">value</span>=<span class="c-orange">"ayol"</span><span class="c-purple">&gt;</span>
+    <span class="c-purple">&lt;label</span> <span class="c-green">for</span>=<span class="c-orange">"ayol"</span><span class="c-purple">&gt;</span><span class="c-white">Ayol</span><span class="c-purple">&lt;/label&gt;</span>
+  <span class="c-purple">&lt;/fieldset&gt;</span>
+
+  <span class="c-gray">&lt;!-- Checkbox --&gt;</span>
+  <span class="c-purple">&lt;input</span> <span class="c-green">type</span>=<span class="c-orange">"checkbox"</span> <span class="c-green">id</span>=<span class="c-orange">"rozilik"</span> <span class="c-green">name</span>=<span class="c-orange">"rozilik"</span> <span class="c-green">required</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;label</span> <span class="c-green">for</span>=<span class="c-orange">"rozilik"</span><span class="c-purple">&gt;</span><span class="c-white">Shartlarga roziman</span><span class="c-purple">&lt;/label&gt;</span>
+
+  <span class="c-gray">&lt;!-- Textarea --&gt;</span>
+  <span class="c-purple">&lt;label</span> <span class="c-green">for</span>=<span class="c-orange">"xabar"</span><span class="c-purple">&gt;</span><span class="c-white">Xabar:</span><span class="c-purple">&lt;/label&gt;</span>
+  <span class="c-purple">&lt;textarea</span> <span class="c-green">id</span>=<span class="c-orange">"xabar"</span> <span class="c-green">name</span>=<span class="c-orange">"xabar"</span> <span class="c-green">rows</span>=<span class="c-orange">"4"</span><span class="c-purple">&gt;&lt;/textarea&gt;</span>
+
+  <span class="c-purple">&lt;button</span> <span class="c-green">type</span>=<span class="c-orange">"submit"</span><span class="c-purple">&gt;</span><span class="c-white">Yuborish</span><span class="c-purple">&lt;/button&gt;</span>
+<span class="c-purple">&lt;/form&gt;</span></code></pre>
+  </div>
+
+  <h3>Barcha input turlari</h3>
+  <div class="input-grid">
+    <div class="input-item"><code>text</code><span>Oddiy matn</span></div>
+    <div class="input-item"><code>email</code><span>Email manzil</span></div>
+    <div class="input-item"><code>password</code><span>Parol</span></div>
+    <div class="input-item"><code>number</code><span>Raqam</span></div>
+    <div class="input-item"><code>tel</code><span>Telefon</span></div>
+    <div class="input-item"><code>url</code><span>Veb manzil</span></div>
+    <div class="input-item"><code>date</code><span>Sana</span></div>
+    <div class="input-item"><code>time</code><span>Vaqt</span></div>
+    <div class="input-item"><code>color</code><span>Rang tanlash</span></div>
+    <div class="input-item"><code>range</code><span>Slayder</span></div>
+    <div class="input-item"><code>file</code><span>Fayl yuklash</span></div>
+    <div class="input-item"><code>checkbox</code><span>Belgilash</span></div>
+    <div class="input-item"><code>radio</code><span>Bir tanlov</span></div>
+    <div class="input-item"><code>search</code><span>Qidiruv</span></div>
+    <div class="input-item"><code>hidden</code><span>Yashirin</span></div>
+    <div class="input-item"><code>submit</code><span>Yuborish</span></div>
+  </div>
+
+  <div class="info-box">💡 <code>label</code> va <code>input</code> ni <code>for</code>/<code>id</code> orqali bog'lang — bu accessibility uchun juda muhim.</div>
+</div>
+
+<!-- BOB 10 -->
+<div class="chapter page-break" id="bob10">
+  <div class="chap-meta">
+    <span class="chap-num">10</span>
+    <span class="chap-label">Layout</span>
+  </div>
+  <h2>Blok va Inline elementlar</h2>
+
+  <div class="two-col">
+    <div>
+      <h3>🟦 Blok elementlar</h3>
+      <p>To'liq kenglikni egallaydi, yangi qatordan boshlanadi.</p>
+      <div class="tag-list">
+        <code>&lt;div&gt;</code><code>&lt;p&gt;</code><code>&lt;h1-h6&gt;</code>
+        <code>&lt;ul&gt;</code><code>&lt;ol&gt;</code><code>&lt;li&gt;</code>
+        <code>&lt;table&gt;</code><code>&lt;form&gt;</code><code>&lt;header&gt;</code>
+        <code>&lt;section&gt;</code><code>&lt;article&gt;</code><code>&lt;footer&gt;</code>
+        <code>&lt;blockquote&gt;</code><code>&lt;pre&gt;</code>
+      </div>
+    </div>
+    <div>
+      <h3>🟨 Inline elementlar</h3>
+      <p>Faqat kerakli joy egallaydi, qator ichida turadi.</p>
+      <div class="tag-list">
+        <code>&lt;span&gt;</code><code>&lt;a&gt;</code><code>&lt;strong&gt;</code>
+        <code>&lt;em&gt;</code><code>&lt;img&gt;</code><code>&lt;input&gt;</code>
+        <code>&lt;button&gt;</code><code>&lt;label&gt;</code><code>&lt;code&gt;</code>
+        <code>&lt;small&gt;</code><code>&lt;br&gt;</code><code>&lt;abbr&gt;</code>
+      </div>
+    </div>
+  </div>
+
+  <div class="code-block" style="margin-top:1.5rem">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> div va span farqi</div>
+    <pre><code><span class="c-gray">&lt;!-- div: blok, layout uchun --&gt;</span>
+<span class="c-purple">&lt;div</span> <span class="c-green">class</span>=<span class="c-orange">"karta"</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;h2&gt;</span><span class="c-white">Sarlavha</span><span class="c-purple">&lt;/h2&gt;</span>
+  <span class="c-purple">&lt;p&gt;</span><span class="c-white">Matn...</span><span class="c-purple">&lt;/p&gt;</span>
+<span class="c-purple">&lt;/div&gt;</span>
+
+<span class="c-gray">&lt;!-- span: inline, matn ichida --&gt;</span>
+<span class="c-purple">&lt;p&gt;</span>
+  <span class="c-white">Narx: </span>
+  <span class="c-purple">&lt;span</span> <span class="c-green">class</span>=<span class="c-orange">"narx"</span><span class="c-purple">&gt;</span><span class="c-white">50,000 so'm</span><span class="c-purple">&lt;/span&gt;</span>
+<span class="c-purple">&lt;/p&gt;</span></code></pre>
+  </div>
+
+  <div class="warning-box">⚠️ Semantik teglar mavjud bo'lsa, <code>&lt;div&gt;</code> o'rniga ularni ishlating. <code>&lt;div&gt;</code> faqat CSS layout uchun.</div>
+</div>
+
+<!-- BOB 11 -->
+<div class="chapter page-break" id="bob11">
+  <div class="chap-meta">
+    <span class="chap-num">11</span>
+    <span class="chap-label">Semantika</span>
+  </div>
+  <h2>Semantik HTML</h2>
+  <p>Semantik teglar sahifaning ma'nosini aniqroq ifodalaydi. Brauzer, qidiruv tizimlari va screen reader lar uchun muhim.</p>
+
+  <div class="two-col">
+    <div>
+      <h3>❌ Semantiksiz</h3>
+      <div class="code-block">
+        <pre><code><span class="c-purple">&lt;div</span> <span class="c-green">id</span>=<span class="c-orange">"header"</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;div</span> <span class="c-green">id</span>=<span class="c-orange">"logo"</span><span class="c-purple">&gt;</span><span class="c-white">Logo</span><span class="c-purple">&lt;/div&gt;</span>
+  <span class="c-purple">&lt;div</span> <span class="c-green">id</span>=<span class="c-orange">"nav"</span><span class="c-purple">&gt;</span><span class="c-white">Menu</span><span class="c-purple">&lt;/div&gt;</span>
+<span class="c-purple">&lt;/div&gt;</span>
+<span class="c-purple">&lt;div</span> <span class="c-green">id</span>=<span class="c-orange">"main"</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;div</span> <span class="c-green">class</span>=<span class="c-orange">"post"</span><span class="c-purple">&gt;</span><span class="c-white">...</span><span class="c-purple">&lt;/div&gt;</span>
+  <span class="c-purple">&lt;div</span> <span class="c-green">id</span>=<span class="c-orange">"sidebar"</span><span class="c-purple">&gt;</span><span class="c-white">...</span><span class="c-purple">&lt;/div&gt;</span>
+<span class="c-purple">&lt;/div&gt;</span>
+<span class="c-purple">&lt;div</span> <span class="c-green">id</span>=<span class="c-orange">"footer"</span><span class="c-purple">&gt;</span><span class="c-white">...</span><span class="c-purple">&lt;/div&gt;</span></code></pre>
+      </div>
+    </div>
+    <div>
+      <h3>✅ Semantik</h3>
+      <div class="code-block">
+        <pre><code><span class="c-purple">&lt;header&gt;</span>
+  <span class="c-purple">&lt;h1&gt;</span><span class="c-white">Logo</span><span class="c-purple">&lt;/h1&gt;</span>
+  <span class="c-purple">&lt;nav&gt;</span><span class="c-white">Menu</span><span class="c-purple">&lt;/nav&gt;</span>
+<span class="c-purple">&lt;/header&gt;</span>
+<span class="c-purple">&lt;main&gt;</span>
+  <span class="c-purple">&lt;article&gt;</span><span class="c-white">...</span><span class="c-purple">&lt;/article&gt;</span>
+  <span class="c-purple">&lt;aside&gt;</span><span class="c-white">...</span><span class="c-purple">&lt;/aside&gt;</span>
+<span class="c-purple">&lt;/main&gt;</span>
+<span class="c-purple">&lt;footer&gt;</span><span class="c-white">...</span><span class="c-purple">&lt;/footer&gt;</span></code></pre>
+      </div>
+    </div>
+  </div>
+
+  <h3>Semantik teglar ro'yxati</h3>
+  <table class="explain-table">
+    <thead><tr><th>Teg</th><th>Vazifasi</th><th>Qachon ishlatish</th></tr></thead>
+    <tbody>
+      <tr><td><code>&lt;header&gt;</code></td><td>Sahifa yoki bo'lim boshi</td><td>Logo, nav, sarlavha</td></tr>
+      <tr><td><code>&lt;nav&gt;</code></td><td>Navigatsiya</td><td>Menyu, breadcrumb</td></tr>
+      <tr><td><code>&lt;main&gt;</code></td><td>Asosiy kontent</td><td>Sahifada faqat 1 ta</td></tr>
+      <tr><td><code>&lt;article&gt;</code></td><td>Mustaqil kontent</td><td>Blog post, yangilik</td></tr>
+      <tr><td><code>&lt;section&gt;</code></td><td>Tematik bo'lim</td><td>Sarlavhali bo'limlar</td></tr>
+      <tr><td><code>&lt;aside&gt;</code></td><td>Qo'shimcha kontent</td><td>Sidebar, reklama</td></tr>
+      <tr><td><code>&lt;footer&gt;</code></td><td>Sahifa yoki bo'lim osti</td><td>Copyright, links</td></tr>
+      <tr><td><code>&lt;figure&gt;</code></td><td>Rasm + izoh</td><td>Rasm, diagram</td></tr>
+      <tr><td><code>&lt;figcaption&gt;</code></td><td>Figure izoh matni</td><td>figure ichida</td></tr>
+      <tr><td><code>&lt;time&gt;</code></td><td>Vaqt/sana</td><td><code>&lt;time datetime="2026-01-01"&gt;</code></td></tr>
+      <tr><td><code>&lt;address&gt;</code></td><td>Aloqa ma'lumotlari</td><td>Manzil, email</td></tr>
+      <tr><td><code>&lt;details&gt;</code></td><td>Yashirin/ochiq kontent</td><td>FAQ, accordion</td></tr>
+      <tr><td><code>&lt;summary&gt;</code></td><td>details sarlavhasi</td><td>details ichida</td></tr>
+    </tbody>
+  </table>
+
+  <h3>details va summary — interaktiv accordion</h3>
+  <div class="code-block">
+    <pre><code><span class="c-purple">&lt;details&gt;</span>
+  <span class="c-purple">&lt;summary&gt;</span><span class="c-white">HTML nima? (bosing)</span><span class="c-purple">&lt;/summary&gt;</span>
+  <span class="c-purple">&lt;p&gt;</span><span class="c-white">HTML — HyperText Markup Language.</span><span class="c-purple">&lt;/p&gt;</span>
+<span class="c-purple">&lt;/details&gt;</span></code></pre>
+  </div>
+  <div class="preview-box">
+    <details style="cursor:pointer">
+      <summary style="font-weight:600;color:#2d3748;padding:0.3rem 0">HTML nima? (bosing)</summary>
+      <p style="margin-top:0.5rem;color:#4a5568">HTML — HyperText Markup Language. Veb sahifalar yaratish uchun belgilash tili.</p>
+    </details>
+  </div>
+</div>
+
+<!-- BOB 12 -->
+<div class="chapter page-break" id="bob12">
+  <div class="chap-meta">
+    <span class="chap-num">12</span>
+    <span class="chap-label">SEO</span>
+  </div>
+  <h2>Meta teglar va SEO</h2>
+  <p><code>&lt;head&gt;</code> ichidagi meta teglar sahifa haqida ma'lumot beradi — brauzer va qidiruv tizimlariga.</p>
+
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> To'liq head bo'limi</div>
+    <pre><code><span class="c-purple">&lt;head&gt;</span>
+  <span class="c-gray">&lt;!-- Asosiy --&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">charset</span>=<span class="c-orange">"UTF-8"</span> <span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">name</span>=<span class="c-orange">"viewport"</span>
+    <span class="c-green">content</span>=<span class="c-orange">"width=device-width, initial-scale=1.0"</span> <span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;title&gt;</span><span class="c-white">Sahifa nomi | Sayt nomi</span><span class="c-purple">&lt;/title&gt;</span>
+
+  <span class="c-gray">&lt;!-- SEO --&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">name</span>=<span class="c-orange">"description"</span>
+    <span class="c-green">content</span>=<span class="c-orange">"Sahifa tavsifi — 150-160 belgi"</span> <span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">name</span>=<span class="c-orange">"keywords"</span>
+    <span class="c-green">content</span>=<span class="c-orange">"html, web, dasturlash"</span> <span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">name</span>=<span class="c-orange">"author"</span>
+    <span class="c-green">content</span>=<span class="c-orange">"Iftixor To'ychiyev"</span> <span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">name</span>=<span class="c-orange">"robots"</span>
+    <span class="c-green">content</span>=<span class="c-orange">"index, follow"</span> <span class="c-purple">/&gt;</span>
+
+  <span class="c-gray">&lt;!-- Open Graph (ijtimoiy tarmoqlar) --&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">property</span>=<span class="c-orange">"og:title"</span>
+    <span class="c-green">content</span>=<span class="c-orange">"Sahifa nomi"</span> <span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">property</span>=<span class="c-orange">"og:description"</span>
+    <span class="c-green">content</span>=<span class="c-orange">"Tavsif matni"</span> <span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">property</span>=<span class="c-orange">"og:image"</span>
+    <span class="c-green">content</span>=<span class="c-orange">"https://sayt.uz/rasm.jpg"</span> <span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">property</span>=<span class="c-orange">"og:url"</span>
+    <span class="c-green">content</span>=<span class="c-orange">"https://sayt.uz"</span> <span class="c-purple">/&gt;</span>
+
+  <span class="c-gray">&lt;!-- Favicon --&gt;</span>
+  <span class="c-purple">&lt;link</span> <span class="c-green">rel</span>=<span class="c-orange">"icon"</span> <span class="c-green">href</span>=<span class="c-orange">"favicon.ico"</span> <span class="c-purple">/&gt;</span>
+
+  <span class="c-gray">&lt;!-- CSS --&gt;</span>
+  <span class="c-purple">&lt;link</span> <span class="c-green">rel</span>=<span class="c-orange">"stylesheet"</span> <span class="c-green">href</span>=<span class="c-orange">"style.css"</span> <span class="c-purple">/&gt;</span>
+<span class="c-purple">&lt;/head&gt;</span></code></pre>
+  </div>
+
+  <table class="explain-table">
+    <thead><tr><th>Meta</th><th>Vazifasi</th><th>Muhimligi</th></tr></thead>
+    <tbody>
+      <tr><td><code>charset</code></td><td>Belgilar kodlash</td><td class="yes">✅ Majburiy</td></tr>
+      <tr><td><code>viewport</code></td><td>Mobil moslashuv</td><td class="yes">✅ Majburiy</td></tr>
+      <tr><td><code>title</code></td><td>Sahifa nomi (tab + Google)</td><td class="yes">✅ Majburiy</td></tr>
+      <tr><td><code>description</code></td><td>Google qidiruv tavsifi</td><td class="warn">⚡ Muhim</td></tr>
+      <tr><td><code>og:image</code></td><td>Ijtimoiy tarmoq rasmi</td><td class="warn">⚡ Tavsiya</td></tr>
+      <tr><td><code>robots</code></td><td>Qidiruv indekslash</td><td>🔵 Ixtiyoriy</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- BOB 13 -->
+<div class="chapter page-break" id="bob13">
+  <div class="chap-meta">
+    <span class="chap-num">13</span>
+    <span class="chap-label">HTML5</span>
+  </div>
+  <h2>Audio va Video</h2>
+
+  <h3>Audio player</h3>
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> Audio</div>
+    <pre><code><span class="c-gray">&lt;!-- Oddiy audio --&gt;</span>
+<span class="c-purple">&lt;audio</span> <span class="c-green">controls</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;source</span> <span class="c-green">src</span>=<span class="c-orange">"musiqa.mp3"</span> <span class="c-green">type</span>=<span class="c-orange">"audio/mpeg"</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;source</span> <span class="c-green">src</span>=<span class="c-orange">"musiqa.ogg"</span> <span class="c-green">type</span>=<span class="c-orange">"audio/ogg"</span><span class="c-purple">&gt;</span>
+<span class="c-purple">&lt;/audio&gt;</span>
+
+<span class="c-gray">&lt;!-- Autoplay + loop (ovoz o'chiq) --&gt;</span>
+<span class="c-purple">&lt;audio</span> <span class="c-green">autoplay</span> <span class="c-green">loop</span> <span class="c-green">muted</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;source</span> <span class="c-green">src</span>=<span class="c-orange">"fon.mp3"</span> <span class="c-green">type</span>=<span class="c-orange">"audio/mpeg"</span><span class="c-purple">&gt;</span>
+<span class="c-purple">&lt;/audio&gt;</span></code></pre>
+  </div>
+
+  <h3>Video player</h3>
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> Video</div>
+    <pre><code><span class="c-purple">&lt;video</span>
+  <span class="c-green">controls</span>
+  <span class="c-green">width</span>=<span class="c-orange">"640"</span>
+  <span class="c-green">height</span>=<span class="c-orange">"360"</span>
+  <span class="c-green">poster</span>=<span class="c-orange">"muqova.jpg"</span>
+  <span class="c-green">preload</span>=<span class="c-orange">"metadata"</span>
+<span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;source</span> <span class="c-green">src</span>=<span class="c-orange">"video.mp4"</span> <span class="c-green">type</span>=<span class="c-orange">"video/mp4"</span><span class="c-purple">&gt;</span>
+  <span class="c-purple">&lt;source</span> <span class="c-green">src</span>=<span class="c-orange">"video.webm"</span> <span class="c-green">type</span>=<span class="c-orange">"video/webm"</span><span class="c-purple">&gt;</span>
+  <span class="c-gray">&lt;!-- Subtitrlar --&gt;</span>
+  <span class="c-purple">&lt;track</span>
+    <span class="c-green">kind</span>=<span class="c-orange">"subtitles"</span>
+    <span class="c-green">src</span>=<span class="c-orange">"subtitles.vtt"</span>
+    <span class="c-green">srclang</span>=<span class="c-orange">"uz"</span>
+    <span class="c-green">label</span>=<span class="c-orange">"O'zbek"</span>
+  <span class="c-purple">/&gt;</span>
+<span class="c-purple">&lt;/video&gt;</span></code></pre>
+  </div>
+
+  <table class="explain-table">
+    <thead><tr><th>Atribut</th><th>Vazifasi</th></tr></thead>
+    <tbody>
+      <tr><td><code>controls</code></td><td>Play/pause tugmalarini ko'rsatish</td></tr>
+      <tr><td><code>autoplay</code></td><td>Avtomatik boshlash</td></tr>
+      <tr><td><code>loop</code></td><td>Takrorlab o'ynash</td></tr>
+      <tr><td><code>muted</code></td><td>Ovozni o'chirish</td></tr>
+      <tr><td><code>poster</code></td><td>Video boshlanishidan oldingi rasm</td></tr>
+      <tr><td><code>preload</code></td><td><code>none</code>, <code>metadata</code>, <code>auto</code></td></tr>
+    </tbody>
+  </table>
+
+  <div class="info-box">💡 Brauzerlar <code>autoplay</code> ni faqat <code>muted</code> bilan birga qo'llab-quvvatlaydi — foydalanuvchi tajribasini himoya qilish uchun.</div>
+</div>
+
+<!-- BOB 14 -->
+<div class="chapter page-break" id="bob14">
+  <div class="chap-meta">
+    <span class="chap-num">14</span>
+    <span class="chap-label">HTML5</span>
+  </div>
+  <h2>HTML5 yangiliklari</h2>
+
+  <h3>Canvas — rasm chizish</h3>
+  <div class="code-block">
+    <pre><code><span class="c-gray">&lt;!-- HTML --&gt;</span>
+<span class="c-purple">&lt;canvas</span> <span class="c-green">id</span>=<span class="c-orange">"myCanvas"</span> <span class="c-green">width</span>=<span class="c-orange">"400"</span> <span class="c-green">height</span>=<span class="c-orange">"200"</span><span class="c-purple">&gt;&lt;/canvas&gt;</span>
+
+<span class="c-gray">&lt;!-- JavaScript bilan --&gt;</span>
+<span class="c-purple">&lt;script&gt;</span>
+  <span class="c-blue">const</span> <span class="c-white">canvas</span> = document.<span class="c-green">getElementById</span>(<span class="c-orange">'myCanvas'</span>);
+  <span class="c-blue">const</span> <span class="c-white">ctx</span> = canvas.<span class="c-green">getContext</span>(<span class="c-orange">'2d'</span>);
+  ctx.<span class="c-white">fillStyle</span> = <span class="c-orange">'#f6ad55'</span>;
+  ctx.<span class="c-green">fillRect</span>(<span class="c-white">10, 10, 150, 80</span>);
+<span class="c-purple">&lt;/script&gt;</span></code></pre>
+  </div>
+
+  <h3>Progress va Meter</h3>
+  <div class="code-block">
+    <pre><code><span class="c-gray">&lt;!-- Progress bar --&gt;</span>
+<span class="c-purple">&lt;label&gt;</span><span class="c-white">Yuklanmoqda:</span><span class="c-purple">&lt;/label&gt;</span>
+<span class="c-purple">&lt;progress</span> <span class="c-green">value</span>=<span class="c-orange">"70"</span> <span class="c-green">max</span>=<span class="c-orange">"100"</span><span class="c-purple">&gt;</span><span class="c-white">70%</span><span class="c-purple">&lt;/progress&gt;</span>
+
+<span class="c-gray">&lt;!-- Meter (o'lchov) --&gt;</span>
+<span class="c-purple">&lt;label&gt;</span><span class="c-white">Disk:</span><span class="c-purple">&lt;/label&gt;</span>
+<span class="c-purple">&lt;meter</span> <span class="c-green">value</span>=<span class="c-orange">"6"</span> <span class="c-green">min</span>=<span class="c-orange">"0"</span> <span class="c-green">max</span>=<span class="c-orange">"10"</span>
+  <span class="c-green">low</span>=<span class="c-orange">"3"</span> <span class="c-green">high</span>=<span class="c-orange">"8"</span> <span class="c-green">optimum</span>=<span class="c-orange">"5"</span><span class="c-purple">&gt;</span>
+<span class="c-purple">&lt;/meter&gt;</span></code></pre>
+  </div>
+  <div class="preview-box">
+    <label style="display:block;margin-bottom:0.3rem;font-size:0.9rem">Yuklanmoqda: 70%</label>
+    <progress value="70" max="100" style="width:100%;height:1.2rem"></progress>
+    <label style="display:block;margin:0.8rem 0 0.3rem;font-size:0.9rem">Disk to'lishi:</label>
+    <meter value="6" min="0" max="10" low="3" high="8" optimum="5" style="width:100%;height:1.2rem"></meter>
+  </div>
+
+  <h3>HTML5 yangi input turlari</h3>
+  <div class="tags-grid">
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-green">type</span>=<span class="c-orange">"date"</span></code></pre></div><div class="tag-result"><input type="date" style="border:1px solid #e2e8f0;padding:0.2rem;border-radius:4px"></div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-green">type</span>=<span class="c-orange">"color"</span></code></pre></div><div class="tag-result"><input type="color" value="#f6ad55" style="border:none;width:2rem;height:1.5rem;cursor:pointer"></div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-green">type</span>=<span class="c-orange">"range"</span></code></pre></div><div class="tag-result"><input type="range" min="0" max="100" value="60" style="width:100%"></div></div>
+    <div class="tag-item"><div class="code-block sm"><pre><code><span class="c-green">type</span>=<span class="c-orange">"search"</span></code></pre></div><div class="tag-result"><input type="search" placeholder="Qidirish..." style="border:1px solid #e2e8f0;padding:0.2rem 0.5rem;border-radius:4px;width:100%"></div></div>
+  </div>
+
+  <h3>HTML5 muhim yangiliklari jadvali</h3>
+  <table class="explain-table">
+    <thead><tr><th>Yangilik</th><th>Tavsif</th></tr></thead>
+    <tbody>
+      <tr><td><code>&lt;canvas&gt;</code></td><td>JavaScript bilan rasm chizish</td></tr>
+      <tr><td><code>&lt;svg&gt;</code></td><td>Vektor grafika</td></tr>
+      <tr><td><code>&lt;video&gt;/&lt;audio&gt;</code></td><td>Native media player</td></tr>
+      <tr><td><code>&lt;details&gt;</code></td><td>Accordion effekti</td></tr>
+      <tr><td><code>&lt;datalist&gt;</code></td><td>Input uchun taklif ro'yxati</td></tr>
+      <tr><td><code>localStorage</code></td><td>Brauzerda ma'lumot saqlash (JS)</td></tr>
+      <tr><td>Geolocation API</td><td>Foydalanuvchi joylashuvi (JS)</td></tr>
+      <tr><td>Drag &amp; Drop API</td><td>Sudrab tashlash (JS)</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- BOB 15 -->
+<div class="chapter page-break" id="bob15">
+  <div class="chap-meta">
+    <span class="chap-num">15</span>
+    <span class="chap-label">Amaliyot</span>
+  </div>
+  <h2>Amaliy loyiha: Shaxsiy portfolio</h2>
+  <p>O'rgangan barcha bilimlaringizni qo'llagan holda to'liq portfolio sahifasi yarating.</p>
+
+  <div class="code-block">
+    <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span> portfolio.html — To'liq misol</div>
+    <pre><code><span class="c-blue">&lt;!DOCTYPE html&gt;</span>
+<span class="c-purple">&lt;html</span> <span class="c-green">lang</span>=<span class="c-orange">"uz"</span><span class="c-purple">&gt;</span>
+<span class="c-purple">&lt;head&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">charset</span>=<span class="c-orange">"UTF-8"</span><span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">name</span>=<span class="c-orange">"viewport"</span> <span class="c-green">content</span>=<span class="c-orange">"width=device-width,initial-scale=1"</span><span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;title&gt;</span><span class="c-white">Ali Valiyev — Portfolio</span><span class="c-purple">&lt;/title&gt;</span>
+  <span class="c-purple">&lt;meta</span> <span class="c-green">name</span>=<span class="c-orange">"description"</span> <span class="c-green">content</span>=<span class="c-orange">"Ali Valiyev — Frontend dasturchi"</span><span class="c-purple">/&gt;</span>
+  <span class="c-purple">&lt;link</span> <span class="c-green">rel</span>=<span class="c-orange">"stylesheet"</span> <span class="c-green">href</span>=<span class="c-orange">"style.css"</span><span class="c-purple">/&gt;</span>
+<span class="c-purple">&lt;/head&gt;</span>
+<span class="c-purple">&lt;body&gt;</span>
+
+  <span class="c-purple">&lt;header&gt;</span>
+    <span class="c-purple">&lt;nav&gt;</span>
+      <span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"#haqida"</span><span class="c-purple">&gt;</span><span class="c-white">Haqida</span><span class="c-purple">&lt;/a&gt;</span>
+      <span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"#loyihalar"</span><span class="c-purple">&gt;</span><span class="c-white">Loyihalar</span><span class="c-purple">&lt;/a&gt;</span>
+      <span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"#aloqa"</span><span class="c-purple">&gt;</span><span class="c-white">Aloqa</span><span class="c-purple">&lt;/a&gt;</span>
+    <span class="c-purple">&lt;/nav&gt;</span>
+  <span class="c-purple">&lt;/header&gt;</span>
+
+  <span class="c-purple">&lt;main&gt;</span>
+    <span class="c-purple">&lt;section</span> <span class="c-green">id</span>=<span class="c-orange">"haqida"</span><span class="c-purple">&gt;</span>
+      <span class="c-purple">&lt;img</span> <span class="c-green">src</span>=<span class="c-orange">"foto.jpg"</span> <span class="c-green">alt</span>=<span class="c-orange">"Ali Valiyev"</span>
+        <span class="c-green">width</span>=<span class="c-orange">"150"</span> <span class="c-green">height</span>=<span class="c-orange">"150"</span><span class="c-purple">/&gt;</span>
+      <span class="c-purple">&lt;h1&gt;</span><span class="c-white">Ali Valiyev</span><span class="c-purple">&lt;/h1&gt;</span>
+      <span class="c-purple">&lt;p&gt;</span><span class="c-white">Frontend dasturchi</span><span class="c-purple">&lt;/p&gt;</span>
+    <span class="c-purple">&lt;/section&gt;</span>
+
+    <span class="c-purple">&lt;section</span> <span class="c-green">id</span>=<span class="c-orange">"loyihalar"</span><span class="c-purple">&gt;</span>
+      <span class="c-purple">&lt;h2&gt;</span><span class="c-white">Loyihalarim</span><span class="c-purple">&lt;/h2&gt;</span>
+      <span class="c-purple">&lt;article&gt;</span>
+        <span class="c-purple">&lt;h3&gt;</span><span class="c-white">Loyiha 1</span><span class="c-purple">&lt;/h3&gt;</span>
+        <span class="c-purple">&lt;p&gt;</span><span class="c-white">Tavsif...</span><span class="c-purple">&lt;/p&gt;</span>
+        <span class="c-purple">&lt;a</span> <span class="c-green">href</span>=<span class="c-orange">"#"</span><span class="c-purple">&gt;</span><span class="c-white">Ko'rish</span><span class="c-purple">&lt;/a&gt;</span>
+      <span class="c-purple">&lt;/article&gt;</span>
+    <span class="c-purple">&lt;/section&gt;</span>
+
+    <span class="c-purple">&lt;section</span> <span class="c-green">id</span>=<span class="c-orange">"aloqa"</span><span class="c-purple">&gt;</span>
+      <span class="c-purple">&lt;h2&gt;</span><span class="c-white">Aloqa</span><span class="c-purple">&lt;/h2&gt;</span>
+      <span class="c-purple">&lt;form</span> <span class="c-green">method</span>=<span class="c-orange">"POST"</span><span class="c-purple">&gt;</span>
+        <span class="c-purple">&lt;input</span> <span class="c-green">type</span>=<span class="c-orange">"text"</span> <span class="c-green">placeholder</span>=<span class="c-orange">"Ismingiz"</span> <span class="c-green">required</span><span class="c-purple">/&gt;</span>
+        <span class="c-purple">&lt;input</span> <span class="c-green">type</span>=<span class="c-orange">"email"</span> <span class="c-green">placeholder</span>=<span class="c-orange">"Email"</span> <span class="c-green">required</span><span class="c-purple">/&gt;</span>
+        <span class="c-purple">&lt;textarea</span> <span class="c-green">placeholder</span>=<span class="c-orange">"Xabar"</span><span class="c-purple">&gt;&lt;/textarea&gt;</span>
+        <span class="c-purple">&lt;button</span> <span class="c-green">type</span>=<span class="c-orange">"submit"</span><span class="c-purple">&gt;</span><span class="c-white">Yuborish</span><span class="c-purple">&lt;/button&gt;</span>
+      <span class="c-purple">&lt;/form&gt;</span>
+    <span class="c-purple">&lt;/section&gt;</span>
+  <span class="c-purple">&lt;/main&gt;</span>
+
+  <span class="c-purple">&lt;footer&gt;</span>
+    <span class="c-purple">&lt;p&gt;</span><span class="c-white">&amp;copy; 2026 Ali Valiyev</span><span class="c-purple">&lt;/p&gt;</span>
+  <span class="c-purple">&lt;/footer&gt;</span>
+
+<span class="c-purple">&lt;/body&gt;</span>
+<span class="c-purple">&lt;/html&gt;</span></code></pre>
+  </div>
+
+  <div class="checklist">
+    <div class="checklist-title">✅ Loyiha tekshiruv ro'yxati</div>
+    <div class="check-item"><span class="check">✓</span> DOCTYPE va lang atributi bor</div>
+    <div class="check-item"><span class="check">✓</span> Meta charset va viewport bor</div>
+    <div class="check-item"><span class="check">✓</span> Barcha rasmlarda alt atributi bor</div>
+    <div class="check-item"><span class="check">✓</span> Semantik teglar ishlatilgan</div>
+    <div class="check-item"><span class="check">✓</span> h1 faqat bir marta ishlatilgan</div>
+    <div class="check-item"><span class="check">✓</span> Form label lari to'g'ri bog'langan</div>
+    <div class="check-item"><span class="check">✓</span> Havolalarda rel="noopener" bor</div>
+    <div class="check-item"><span class="check">✓</span> HTML validator dan o'tkazilgan</div>
+  </div>
+</div>
+
+<!-- OXIRGI SAHIFA -->
+<div class="back-cover page-break">
+  <div class="bc-content">
+    <div class="bc-badge">🎓</div>
+    <h2>Tabriklaymiz!</h2>
+    <p>Siz HTML ni to'liq o'rgandingiz</p>
+    <div class="bc-steps">
+      <div class="bc-step done">✅ HTML</div>
+      <div class="bc-arrow">→</div>
+      <div class="bc-step next">⏭ CSS</div>
+      <div class="bc-arrow">→</div>
+      <div class="bc-step next">⏭ JavaScript</div>
+    </div>
+    <div class="bc-divider"></div>
+    <p class="bc-author">Iftixor To'ychiyev</p>
+    <p class="bc-role">Web dasturlash o'qituvchisi</p>
+  </div>
+</div>
+
+<button class="print-btn" onclick="window.print()">🖨️ Kitobni chop etish</button>
+
+</body>
+</html>
